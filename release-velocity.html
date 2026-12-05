@@ -496,11 +496,11 @@
 
     <div class="hero-stats">
         <div class="hero-stat">
-            <div class="hero-stat-num" style="color: var(--accent-blue);" id="total-releases">267</div>
+            <div class="hero-stat-num" style="color: var(--accent-blue);" id="total-releases">286</div>
             <div class="hero-stat-label">Total Releases</div>
         </div>
         <div class="hero-stat">
-            <div class="hero-stat-num" style="color: var(--accent-green);">210</div>
+            <div class="hero-stat-num" style="color: var(--accent-green);">217</div>
             <div class="hero-stat-label">Days Since First Release</div>
         </div>
         <div class="hero-stat">
@@ -695,6 +695,25 @@
 // RELEASE DATA — sourced from github/copilot-cli changelog.md
 // ============================================================
 const releases = [
+    { v: "1.0.122-1", d: "2026-12-04", h: "Org allow-all mode only with mandatory sandbox, Browser Use 0.3.0", t: "patch" },
+    { v: "1.0.122-0", d: "2026-12-04", h: "workspaceIndependent MCP config, OTel exporter size-based rollover", t: "patch" },
+    { v: "1.0.121", d: "2026-12-04", h: "transparentBackground setting, marketplace plugins from HTTPS ZIP archives", t: "minor" },
+    { v: "1.0.121-2", d: "2026-12-04", h: "Follow-up question fix, rate-limit reset times in local time zone", t: "patch" },
+    { v: "1.0.121-1", d: "2026-12-03", h: "transparentBackground setting in /settings", t: "patch" },
+    { v: "1.0.121-0", d: "2026-12-03", h: "Marketplace plugin ZIP install, shared /settings dashboard", t: "patch" },
+    { v: "1.0.120", d: "2026-12-03", h: "--extension-preload flag, --blind with --model, extension approval scopes", t: "minor" },
+    { v: "1.0.120-2", d: "2026-12-03", h: "Fixes and changes", t: "patch" },
+    { v: "1.0.120-1", d: "2026-12-02", h: "--extension-preload flag, --blind with --model", t: "patch" },
+    { v: "1.0.120-0", d: "2026-12-02", h: "User-installed extension approval across repositories", t: "patch" },
+    { v: "1.0.119", d: "2026-12-02", h: "Change session directory tool, auto-resume sessions via OSC 7577", t: "minor" },
+    { v: "1.0.119-4", d: "2026-12-02", h: "Change session directory tool in Settings", t: "patch" },
+    { v: "1.0.119-3", d: "2026-12-02", h: "cd/previous-directory shell fix, unsent prompt recovery", t: "patch" },
+    { v: "1.0.119-2", d: "2026-12-02", h: "Cancelled vs failed tool calls in concise transcript", t: "patch" },
+    { v: "1.0.119-1", d: "2026-12-01", h: "Windows sandbox pnpm/uv/dotnet fixes, auto-resume on background agent failure", t: "patch" },
+    { v: "1.0.119-0", d: "2026-12-01", h: "Auto-resume saved sessions (OSC 7577), Assisted Permissions for Git commits", t: "patch" },
+    { v: "1.0.118", d: "2026-12-01", h: "Concise transcript by default, COPILOT_ALLOW_PROCESS_SPAWN=0", t: "minor" },
+    { v: "1.0.118-3", d: "2026-12-01", h: "Concise transcript, Ctrl+O view cycling", t: "patch" },
+    { v: "1.0.118-2", d: "2026-11-28", h: "Ctrl+R search history navigation fix", t: "patch" },
     { v: "1.0.118-1", d: "2026-11-27", h: "MCP enable/disable concurrent change fix", t: "patch" },
     { v: "1.0.118-0", d: "2026-11-27", h: "Sandbox CA cert paths in /sandbox policy, org custom agents honor configured model", t: "patch" },
     { v: "1.0.117", d: "2026-11-27", h: "sandbox extraCaCertificates setting, explicit tool exposure for custom agents", t: "minor" },

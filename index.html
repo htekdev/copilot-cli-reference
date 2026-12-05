@@ -641,7 +641,7 @@
 <div class="hero" id="top">
     <h1 class="hero-title">GitHub Copilot CLI</h1>
     <p class="hero-sub">The complete reference — every surface, every config, every command. One page.</p>
-    <p class="hero-version">v1.0.117 &nbsp;·&nbsp; Claude Opus 5 / Claude Haiku 5.5 / GPT-6 Astra / Gemini 4 Argon &nbsp;·&nbsp; November 27, 2026</p>
+    <p class="hero-version">v1.0.122 &nbsp;·&nbsp; Claude Opus 5 / Claude Haiku 5.5 / GPT-6 Astra / Gemini 4 Argon &nbsp;·&nbsp; December 4, 2026</p>
 </div>
 
 <hr class="section-divider">
@@ -1235,7 +1235,7 @@
                     <tr><td><code>Shift+Tab</code></td><td class="desc">Cycle modes (interactive → plan → autopilot)</td></tr>
                     <tr><td><code>Ctrl+S</code></td><td class="desc">Run command while preserving input</td></tr>
                     <tr><td><code>Ctrl+T</code></td><td class="desc">Toggle reasoning display</td></tr>
-                    <tr><td><code>Ctrl+O</code></td><td class="desc">Expand all timeline items</td></tr>
+                    <tr><td><code>Ctrl+O</code></td><td class="desc">Cycle transcript views: collapsed, grouped, detailed <span class="badge-new">New</span></td></tr>
                     <tr><td><code>Ctrl+E</code></td><td class="desc">Pre-conversation environment picker to switch between local and cloud runs <span class="badge-new">New</span></td></tr>
                     <tr><td><code>Ctrl+G</code></td><td class="desc">Edit prompt in external editor</td></tr>
                     <tr><td><code>Ctrl+L</code></td><td class="desc">Clear terminal screen without clearing session <span class="badge-new">New</span></td></tr>
@@ -1366,6 +1366,8 @@
                 <thead><tr><th>Flag</th><th>Purpose</th></tr></thead>
                 <tbody>
                     <tr><td><code>-p "prompt"</code></td><td class="desc">Programmatic mode — execute and exit</td></tr>
+                    <tr><td><code>--extension-preload</code></td><td class="desc">Load trusted Node.js modules before extensions start (repeatable) <span class="badge-new">New</span></td></tr>
+                    <tr><td><code>--blind</code></td><td class="desc">With --model, hide the selected model in the terminal <span class="badge-new">New</span></td></tr>
                     <tr><td><code>-C &lt;directory&gt;</code></td><td class="desc">Change working directory before starting, similar to git -C <span class="badge-new">New</span></td></tr>
                     <tr><td><code>--autopilot</code></td><td class="desc">Enable autonomous continuation</td></tr>
                     <tr><td><code>--yolo</code></td><td class="desc">Allow all permissions (alias: --allow-all)</td></tr>
@@ -1523,7 +1525,7 @@ my-project/
 <!-- ===== FOOTER ===== -->
 <footer>
     <p>Built for demo purposes · <a href="https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-copilot-cli">Official Docs</a> · <a href="https://github.com/github/copilot-cli">GitHub Repo</a> · <a href="references.html">📚 References</a> · <a href="how-it-was-made.html">🛠️ How This Was Made</a> · <a href="demo-agenda.html">📋 Demo Agenda</a> · <a href="learning-paths.html">🎓 Learning Paths</a> · <a href="release-velocity.html">🚀 Releases</a> · <a href="live-build-log.html">🔨 Build Log</a></p>
-    <p style="margin-top: 8px;">Last updated: November 2026</p>
+    <p style="margin-top: 8px;">Last updated: December 2026</p>
 </footer>
 
 <!-- Minimal JS for active nav highlighting -->
