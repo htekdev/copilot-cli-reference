@@ -496,7 +496,7 @@
 
     <div class="hero-stats">
         <div class="hero-stat">
-            <div class="hero-stat-num" style="color: var(--accent-blue);" id="total-releases">286</div>
+            <div class="hero-stat-num" style="color: var(--accent-blue);" id="total-releases">305</div>
             <div class="hero-stat-label">Total Releases</div>
         </div>
         <div class="hero-stat">
@@ -687,7 +687,7 @@
 <!-- FOOTER -->
 <footer>
     <p>Data sourced from the official <a href="https://github.com/github/copilot-cli/blob/main/changelog.md">changelog.md</a> and <a href="https://github.com/github/copilot-cli/releases">GitHub releases</a>.</p>
-    <p style="margin-top: 4px;"><a href="index.html">← Back to Home</a> · <a href="references.html">📚 References</a> · <a href="how-it-was-made.html">🛠️ How This Was Made</a> · <a href="demo-agenda.html">📋 Demo Agenda</a> · <a href="live-build-log.html">🔨 Build Log</a> · Last updated: November 2026</p>
+    <p style="margin-top: 4px;"><a href="index.html">← Back to Home</a> · <a href="references.html">📚 References</a> · <a href="how-it-was-made.html">🛠️ How This Was Made</a> · <a href="demo-agenda.html">📋 Demo Agenda</a> · <a href="live-build-log.html">🔨 Build Log</a> · Last updated: December 2026</p>
 </footer>
 
 <script>
@@ -695,6 +695,25 @@
 // RELEASE DATA — sourced from github/copilot-cli changelog.md
 // ============================================================
 const releases = [
+    { v: "1.0.126-1", d: "2026-12-11", h: "Remote MCP connection failure explanations, faster prompt after wake from sleep", t: "patch" },
+    { v: "1.0.126-0", d: "2026-12-11", h: "Sandbox recovery hints for unset variables, /sandbox $$ escaping", t: "patch" },
+    { v: "1.0.125", d: "2026-12-11", h: "ACP follow-up messages during active turn, macOS Mach service sandbox rules, copilot sessions list", t: "minor" },
+    { v: "1.0.125-5", d: "2026-12-11", h: "Duplicate policy revocation warning fix on account switch", t: "patch" },
+    { v: "1.0.125-4", d: "2026-12-11", h: "ACP follow-up messages during active turn", t: "patch" },
+    { v: "1.0.125-3", d: "2026-12-11", h: "macOS Mach service sandbox rules, connector docs via i in /config mcp", t: "patch" },
+    { v: "1.0.125-2", d: "2026-12-10", h: "macOS Mach service sandbox rules, connector docs via i in /config mcp", t: "patch" },
+    { v: "1.0.125-1", d: "2026-12-10", h: "copilot sessions list with --json output", t: "patch" },
+    { v: "1.0.125-0", d: "2026-12-09", h: "Inline Fusion feedback question, /sandbox policy shows OS", t: "patch" },
+    { v: "1.0.124", d: "2026-12-09", h: "Voice dictation for free-text prompts, voice.language setting, per-platform sandbox filesystem rules", t: "minor" },
+    { v: "1.0.124-3", d: "2026-12-09", h: "/sandbox per-OS filesystem rule editing", t: "patch" },
+    { v: "1.0.124-2", d: "2026-12-09", h: "Voice dictation for free-text prompts, assistant notes in concise timeline", t: "patch" },
+    { v: "1.0.124-1", d: "2026-12-08", h: "voice.language setting, 20 MiB image view limit", t: "patch" },
+    { v: "1.0.124-0", d: "2026-12-08", h: "sandbox.userPolicy.filesystem.platforms, oauthScopes for remote MCP servers", t: "patch" },
+    { v: "1.0.123", d: "2026-12-08", h: "Skill budget warning (SKILL_CHAR_BUDGET), programmatic tool calling opt-in in /settings", t: "minor" },
+    { v: "1.0.123-2", d: "2026-12-08", h: "Windows sandbox retry with narrower permissions", t: "patch" },
+    { v: "1.0.123-1", d: "2026-12-07", h: "Session Log Viewer canvases for agents, content filter notice fix", t: "patch" },
+    { v: "1.0.123-0", d: "2026-12-07", h: "Skill budget warning, programmatic tool calling opt-in", t: "patch" },
+    { v: "1.0.122", d: "2026-12-07", h: "Org allow-all only with mandatory sandbox, workspaceIndependent MCP config", t: "minor" },
     { v: "1.0.122-1", d: "2026-12-04", h: "Org allow-all mode only with mandatory sandbox, Browser Use 0.3.0", t: "patch" },
     { v: "1.0.122-0", d: "2026-12-04", h: "workspaceIndependent MCP config, OTel exporter size-based rollover", t: "patch" },
     { v: "1.0.121", d: "2026-12-04", h: "transparentBackground setting, marketplace plugins from HTTPS ZIP archives", t: "minor" },
