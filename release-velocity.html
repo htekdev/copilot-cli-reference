@@ -496,15 +496,15 @@
 
     <div class="hero-stats">
         <div class="hero-stat">
-            <div class="hero-stat-num" style="color: var(--accent-blue);" id="total-releases">324</div>
+            <div class="hero-stat-num" style="color: var(--accent-blue);" id="total-releases">336</div>
             <div class="hero-stat-label">Total Releases</div>
         </div>
         <div class="hero-stat">
-            <div class="hero-stat-num" style="color: var(--accent-green);">217</div>
+            <div class="hero-stat-num" style="color: var(--accent-green);">455</div>
             <div class="hero-stat-label">Days Since First Release</div>
         </div>
         <div class="hero-stat">
-            <div class="hero-stat-num" style="color: var(--accent-purple);">1.7</div>
+            <div class="hero-stat-num" style="color: var(--accent-purple);">1.4</div>
             <div class="hero-stat-label">Days Between Releases</div>
         </div>
         <div class="hero-stat">
@@ -695,6 +695,18 @@
 // RELEASE DATA — sourced from github/copilot-cli changelog.md
 // ============================================================
 const releases = [
+    { v: "1.0.130-11", d: "2026-12-25", h: "Faster first response and large-session resume on Windows", t: "patch" },
+    { v: "1.0.130-10", d: "2026-12-25", h: "COPILOT_GITHUB_MCP_TOKEN, double Esc to restore an unanswered prompt, faster Windows startup", t: "patch" },
+    { v: "1.0.130-9", d: "2026-12-25", h: "Pre-release build toward 1.0.130", t: "patch" },
+    { v: "1.0.130-8", d: "2026-12-24", h: "Pre-release build toward 1.0.130", t: "patch" },
+    { v: "1.0.130-7", d: "2026-12-24", h: "Faster startup with an empty package cache, recovery from too-many-messages errors", t: "patch" },
+    { v: "1.0.130-6", d: "2026-12-23", h: "Pre-release build toward 1.0.130", t: "patch" },
+    { v: "1.0.130-5", d: "2026-12-22", h: "PowerShell path permission fixes, GitHub MCP tools kept with ACP, GNOME proxy support", t: "patch" },
+    { v: "1.0.130-4", d: "2026-12-22", h: "copilot --resume-all, better permission prompts on short terminals", t: "patch" },
+    { v: "1.0.130-3", d: "2026-12-22", h: "Pre-release build toward 1.0.130", t: "patch" },
+    { v: "1.0.130-2", d: "2026-12-22", h: "Claude Opus 5.6 and Sonnet 5.6 support, faster Assisted Permissions", t: "patch" },
+    { v: "1.0.130-1", d: "2026-12-21", h: "Pre-release build toward 1.0.130", t: "patch" },
+    { v: "1.0.130-0", d: "2026-12-21", h: "Bundled Connector skills, --service-tier flex for -p, short session titles in ACP editors", t: "patch" },
     { v: "1.0.129", d: "2026-12-18", h: "Saved folder access (/add-dir --save, /remove-dir), project skills from .copilot/skills, sandbox.computerUseBypass", t: "minor" },
     { v: "1.0.129-5", d: "2026-12-18", h: "Pre-release build toward 1.0.129", t: "patch" },
     { v: "1.0.129-4", d: "2026-12-17", h: "Pre-release build toward 1.0.129", t: "patch" },
