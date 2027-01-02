@@ -496,15 +496,15 @@
 
     <div class="hero-stats">
         <div class="hero-stat">
-            <div class="hero-stat-num" style="color: var(--accent-blue);" id="total-releases">336</div>
+            <div class="hero-stat-num" style="color: var(--accent-blue);" id="total-releases">351</div>
             <div class="hero-stat-label">Total Releases</div>
         </div>
         <div class="hero-stat">
-            <div class="hero-stat-num" style="color: var(--accent-green);">455</div>
+            <div class="hero-stat-num" style="color: var(--accent-green);">463</div>
             <div class="hero-stat-label">Days Since First Release</div>
         </div>
         <div class="hero-stat">
-            <div class="hero-stat-num" style="color: var(--accent-purple);">1.4</div>
+            <div class="hero-stat-num" style="color: var(--accent-purple);">1.3</div>
             <div class="hero-stat-label">Days Between Releases</div>
         </div>
         <div class="hero-stat">
@@ -687,7 +687,7 @@
 <!-- FOOTER -->
 <footer>
     <p>Data sourced from the official <a href="https://github.com/github/copilot-cli/blob/main/changelog.md">changelog.md</a> and <a href="https://github.com/github/copilot-cli/releases">GitHub releases</a>.</p>
-    <p style="margin-top: 4px;"><a href="index.html">← Back to Home</a> · <a href="references.html">📚 References</a> · <a href="how-it-was-made.html">🛠️ How This Was Made</a> · <a href="demo-agenda.html">📋 Demo Agenda</a> · <a href="live-build-log.html">🔨 Build Log</a> · Last updated: December 2026</p>
+    <p style="margin-top: 4px;"><a href="index.html">← Back to Home</a> · <a href="references.html">📚 References</a> · <a href="how-it-was-made.html">🛠️ How This Was Made</a> · <a href="demo-agenda.html">📋 Demo Agenda</a> · <a href="live-build-log.html">🔨 Build Log</a> · Last updated: January 2027</p>
 </footer>
 
 <script>
@@ -695,6 +695,21 @@
 // RELEASE DATA — sourced from github/copilot-cli changelog.md
 // ============================================================
 const releases = [
+    { v: "1.0.130-26", d: "2027-01-02", h: "Pre-release build toward 1.0.130", t: "patch" },
+    { v: "1.0.130-25", d: "2027-01-01", h: "Pre-release build toward 1.0.130", t: "patch" },
+    { v: "1.0.130-24", d: "2027-01-01", h: "Mid-turn model switches apply on the next request; completed tool calls stay visible after compaction", t: "patch" },
+    { v: "1.0.130-23", d: "2027-01-01", h: "Smaller install size, lighter /chronicle reindex, review for env-setting shell commands", t: "patch" },
+    { v: "1.0.130-22", d: "2026-12-31", h: "Sessions reopen when an attached image was replaced by a pipe or device", t: "patch" },
+    { v: "1.0.130-21", d: "2026-12-31", h: "timelineView: chronological setting, MCP, hooks and Entra auth fixes", t: "patch" },
+    { v: "1.0.130-20", d: "2026-12-31", h: "Recursive MCP schemas with Gemini, context usage and Windows allow-rule fixes", t: "patch" },
+    { v: "1.0.130-19", d: "2026-12-30", h: "Compaction reliability, Copilot Fusion and large-output stall fixes", t: "patch" },
+    { v: "1.0.130-18", d: "2026-12-30", h: "Prevent repeated auto-compaction, Copilot Fusion fixes", t: "patch" },
+    { v: "1.0.130-17", d: "2026-12-29", h: "Faster first Fusion prompt; Autopilot stops at the AI credit limit", t: "patch" },
+    { v: "1.0.130-16", d: "2026-12-29", h: "Smaller download, accurate footer context usage, faster /chronicle reindex", t: "patch" },
+    { v: "1.0.130-15", d: "2026-12-29", h: "WebSocket follow-up recovery", t: "patch" },
+    { v: "1.0.130-14", d: "2026-12-28", h: "Inline shell output in Zed/ACP; Esc twice restores an unanswered prompt", t: "patch" },
+    { v: "1.0.130-13", d: "2026-12-28", h: "Unicode wrapping fixes; hook-blocked autopilot prompts exit 1", t: "patch" },
+    { v: "1.0.130-12", d: "2026-12-26", h: "Pre-release build toward 1.0.130", t: "patch" },
     { v: "1.0.130-11", d: "2026-12-25", h: "Faster first response and large-session resume on Windows", t: "patch" },
     { v: "1.0.130-10", d: "2026-12-25", h: "COPILOT_GITHUB_MCP_TOKEN, double Esc to restore an unanswered prompt, faster Windows startup", t: "patch" },
     { v: "1.0.130-9", d: "2026-12-25", h: "Pre-release build toward 1.0.130", t: "patch" },
